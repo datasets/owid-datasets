@@ -1,0 +1,22 @@
+{
+  "name": "owid-datasets",
+  "title": "OWID Dataset Collection",
+  "description": "Collection-level metadata for datasets exported from the Our World in Data database.",
+  "profile": "data-package",
+  "licenses": [
+    {
+      "name": "ODC-PDDL-1.0",
+      "path": "http://opendatacommons.org/licenses/pddl/",
+      "title": "Open Data Commons Public Domain Dedication and License v1.0"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Our World in Data",
+      "path": "https://ourworldindata.org/",
+      "title": "Our World in Data"
+    }
+  ],
+  "resources": [],
+  "version": "0.1.0"
+}
