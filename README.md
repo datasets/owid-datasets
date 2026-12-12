@@ -2,8 +2,8 @@
 
 # OWID Dataset Collection
 
-The data format and organization of this repository isn't yet finalized, use with caution!
+**This collection no longer updates.** Our World in Data has archived the upstream repository ([owid/owid-datasets](https://github.com/owid/owid-datasets), last updated April 2025); for current figures use [ourworldindata.org](https://ourworldindata.org/), where every chart offers its data as CSV. Each dataset is a folder under `data/` with its CSV and source notes.
 
-This is an ongoing collection of datasets with source information in CSV+datapackage format, exported automatically from the ourworldindata.org database. Most datasets included here are annual time series data for social and economic indicators by country.
+This is a collection of datasets with source information in CSV+datapackage format, exported automatically from the ourworldindata.org database. Most datasets included here are annual time series data for social and economic indicators by country.
 
 The repository covers mainly smaller datasets which have been individually uploaded and annotated with source information by OWID authors. We also use some larger external data collections on the website like the World Development Indicators, which aren't currently included here.
