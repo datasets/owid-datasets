@@ -25,7 +25,7 @@ def main():
         with open(os.path.join(ROOT, path), newline="", encoding="utf-8") as f:
             reader = csv.reader(f)
             header = next(reader, [])
-            rows = list(reader)
+            rows = [r for r in reader if any(c.strip() for c in r)]  # nine upstream CSVs are header-only
         years = []
         if "Year" in header:
             i = header.index("Year")
